@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <script>
+       class student{
+            name
+            phy
+            che
+            math
+
+            studentdetails=function()
+       
+       {
+        document.write("-----students details---"+"</br>")
+        document.write("name"+" "+this.name+"</br>")
+        document.write("phy marks"+" "+this.phy+"</br>")
+        document.write("che marks"+" "+this.che+"</br>") 
+        document.write("math marks"+" "+this.math+"</br>")  
+       }
+       
+       per=function()
+       {
+          var total=this.che+this.phy+this.math;
+          var percentage=(total/300.00)*100.00
+          document.write(this.name+" "+percentage+"%"+"</br>")
+       }
+          }
+        var v1=new student(); 
+        v1.name="JAI"
+        v1.che=87
+        v1.phy=75
+        v1.math=90
+
+        v1.studentdetails()
+        v1.per()
+        document.write("</br>")
+        
+        var v2=new student(); 
+        v2.name="SIVA"
+        v2.che=78
+        v2.phy=65
+        v2.math=85
+
+        v2.studentdetails()
+        v2.per()
+       
+   </script> 
+</body>
+</html>

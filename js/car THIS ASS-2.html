@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <script>
+       class car{
+         name
+         price
+         mailage
+         modeal
+         colour
+         cardetails=function()
+       
+       {
+        document.write("----- car details---"+"</br>")
+        document.write("name"+" "+this.name+"</br>")
+        document.write("price "+" "+this.price+"</br>")
+        document.write("modeal "+" "+this.modeal+"</br>")  
+        document.write("mailage "+" "+this.mailage+"</br>") 
+        document.write("colour "+" "+this.colour+"</br>")  
+       }
+      
+       
+       per=function()
+       {
+          var total=this.price+this.modeal+this.mailage+this.colour;
+          var percentage=(total/200.00)*100.00
+          document.write(this.name+" "+percentage+"%"+"</br>")
+       }
+      }
+   
+        var v1=new car(); 
+        v1.name="shift"
+        v1.price=100000
+        v1.modeal=2020
+        v1.mailage=15
+        v1.colour="black"
+
+        v1.cardetails()
+        v1.per()
+        document.write("</br>")
+
+        var v2=new car(); 
+        v2.name="verna"
+        v2.price=20000
+        v2.modeal=2021
+        v2.mailage=20
+        v2.colour="blue"
+
+        v2.cardetails()
+        v2.per()
+   </script> 
+</body>
+</html>

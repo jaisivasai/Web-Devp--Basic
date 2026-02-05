@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creating Form</title>
+
+    <style>
+        body{
+            background-image: url(./img/TajMahal.jpg);
+            background-repeat: no-repeat;
+            background-color: bisque;
+            background-size: cover;
+        }
+        form{
+            width: 50%;
+            margin: auto;
+        }
+        lable{
+            float: left;
+        }
+        input{
+            float: right;
+        }
+        legend{
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    
+<form>
+    <fieldset>
+        <legend>This is a Form</legend>
+        <label for="Name">Name :</label>
+        <input type="text" placeholder="This is a Name" required>
+        <br>
+        <br>
+        <label for="SName">Surname :</label>
+        <input type="text" placeholder="This is a Sur Name">
+        <br>
+        <br>
+        <label for="Email">Email :</label>
+        <input type="Email" required>
+        <br>
+        <br>
+        <input type="Submit">
+    </fieldset>
+</form>
+
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+       h1{
+          font-size: 40px;
+          text-align: center;
+       }
+       form{
+          border: 2px solid black;
+          padding: 10px;
+          width: 50%;
+          margin: auto;
+       }
+        input{
+           float: right;
+
+        }
+
+    </style>
+
+</head>
+<body>
+   <h1>STUDENT DETAILS</h1>
+   <form >
+       <label for="Fname">Fname :</label>
+       <input type="text" name="Fname" id="Fname" placeholder="enter f name" required>
+       <br>
+       <br>
+       <label for="Lname">Lname :</label>
+       <input type="text" name="Lname" id="Lname" placeholder="last name" required>
+       <br>
+       <br>
+       <label for="Uname">Uname :</label>
+       <input type="text" name="Uname" id="Uname" placeholder="user name" required>
+       <br>
+       <br>
+       <label for="pwd">Password :</label>
+       <input type="password" name="pwd" id="pwd" placeholder="Password" required>
+       <br>
+       <br>
+       <label for="cpwd">Confirm password :</label>
+       <input type="text" name="cpwd" id="cpwd">
+       <br>
+       <br>
+       <label for="Email">Email :</label>
+       <input type="Email" required>
+       <br>
+       <br> 
+       <label for="Gender">Gender :</label>
+       <input type="radio" name="gender" value="male" style="float: none;">Male
+       <input type="radio" name="gender" value="Female" style="float: none;">Female
+       <input type="radio" name="gender" value="Others" style="float: none;">Others
+        <br>
+       <br>
+       <label for="edu">QULAIFICATION :</label>
+       <select name="Qulaification" id="edu">
+          <option value="BE">BE</option>
+          <option value="DIPLO">DIP</option>
+          <option value="10TH">10TH</option>
+          <option value="12TH">12TH</option>
+</select>
+<br>
+<br>
+<label for="yop">YEAR PASSOUT :</label>
+<input type="number" min="2015" max="2021" name="yop" id="yop">
+<br>
+<br>
+<label for="palce">palce :</label>
+<input list="city" name="place">
+<datalist id="city">
+<option value="BANGAORE">BANGAORE</option>
+<option value="VIJAYAWADA">VIJAYAWADA</option>
+<option value="PUTTUR">PUTTUR</option>
+<option value="CHENNAI">CHENNAI</option>
+</datalist>
+<br>
+<br>
+<label for="Address">Address :</label>
+<textarea name="Address" id="Address" cols="30" rows="10"></textarea>
+<br>
+<br>
+<label for="subject">subject</label>
+<input type="checkbox" name="sub1" value="java" style="float: none;">java
+<input type="checkbox" value="WEB" style="float: none;">WEB
+<input type="checkbox" value="HTML" style="float: none;">HTML
+<input type="checkbox"  value=".NET" style="float: none;">.NET
+<br>
+<br>
+<input type="submit" value="send">
+   </form> 
+</body>
+</html>

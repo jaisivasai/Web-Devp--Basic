@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<%@page import="com.Servlet.RegisterMessage"%>
+<html>
+<meta charset="ISO-8859-1">
+
+<body>
+<head>
+<title>Register</title>
+
+<!-- ------This script is Used To be a Avoid ---To prevent Browser From Going Back to Previse Page--- -->
+<script>
+function preventBack() {window.history.forward()};
+setTimeout("preventBack()",0);
+window.onunload=function(){null;}
+</script>
+<!-- _____________________________________________________________________________________________________ -->
+
+
+<%@include file="components/comoun_css_js.jsp" %>
+</head>
+<body>
+<%@include file="components/Home Page navbar.jsp" %>
+<div class="container-fluid">
+<div class="row mt-5">
+<div class="col-md-5 offset-md-3">
+<div class="card">
+
+<div class="card-body ">
+<%@include file="Register logo.html" %>
+<h2 class="text-center">Register here</h2>
+
+<!-- ---------------------------RegisterMessage---alert-Box------------------------------------ -->
+
+<%RegisterMessage m1 =(RegisterMessage) session.getAttribute("msg");
+if(m1!=null) {%>
+<div class="alert alert-warning alert-dismissible fade show" role="alert">
+<strong><%=m1. getContent()%>!</strong>
+
+
+<img src="./images/reg-success.png">
+  <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+    <span aria-hidden="true">&times;</span>
+  </button>
+</div>
+<% } %>
+<%session.removeAttribute("msg"); %>
+
+<!-- <!-- _____________End of Tag________________RegisterMessage---alert-Box_________________________ -->
+
+<form 
+class="form-group" 
+action="register" 
+method="post">
+
+<table>
+<tr >
+<td>Enter Your UserName</td>
+<td><input type="text" name="uname" class=""required></td>
+</tr>
+<tr>
+<td>Enter Your Email</td>
+<td><input type="email" name="uemail"class=""required></td>
+</tr>
+<tr>
+<td>Enter Your Password</td>
+<td><input type="password" name="pass1"class=""required></td>
+</tr>
+<tr>
+<td>Confirm Password</td>
+<td><input type="password" name="pass2"class=""required></td>
+</tr>
+
+<tr>
+<td></td>
+<td></td>
+</tr>
+<tr>
+
+
+<td></td>
+<td>
+
+<input type="submit" value="Register">
+<input type="reset" value="Clear">
+<p>Already Registered ?<br> <strong>"Please Go to the LOGIN--Page"</strong> </p>
+</td>
+ </table>
+</form>
+
+           </div>
+        </div>
+      </div> 
+     </div>
+  </div> 
+</body>
+</html>

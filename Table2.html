@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table creation</title>
+  
+    <style>
+        table,th,td{
+            border: 2px solid black;
+            /* border-collapse is use to remove the unwanted spacing in table */
+            border-collapse: collapse;
+        }
+
+        table{
+            width: 60%;
+            /* margin auto it will get to center the table */
+            margin: auto;
+        }
+
+        th,td{
+            /* padding is use in side the space */
+            padding: 10px 10px;
+            /* background-color: coral; */
+            text-align: center;
+            /* color: red; */
+        }
+
+         tr{
+             background-color:green;
+         }
+
+         
+
+         tr:hover{
+             background-color:yellowgreen ;
+             color: red;
+         }
+         #head:hover{
+             background-color: burlywood;
+             color: darkcyan;
+         }
+    </style>
+
+
+</head>
+<body>
+   
+    <div>
+        <!-- table -->
+        <table>
+            <!--TR table row -->
+            <tr id="head">
+                <!--TH table heading -->
+              <th>Name</th>
+              <th>Age</th>
+              <th>PH NO</th>
+            </tr>
+            <tr>
+                <!-- TD table rata -->
+                <td>Hari</td>
+                <td>22</td>
+                <td>9015478910</td>
+            </tr>
+            <tr>
+                <td>Jai</td>
+                <td>29</td>
+                <td>9014568795</td>
+            </tr>
+            <tr>
+                <td>Sai</td>
+                <td>45</td>
+                <td>9549871269</td>
+            </tr>
+        </table>
+    </div>
+
+</body>
+</html>
