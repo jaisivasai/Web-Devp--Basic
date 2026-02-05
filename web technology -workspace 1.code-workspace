@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"path": "../web technology"
+		},
+		{
+			"path": "../Dizbloom Pro"
+		},
+		{
+			"path": "../Demo"
+		}
+	],
+	"settings": {
+		"liveServer.settings.port": 5501,
+		"liveServer.settings.multiRootWorkspaceName": "Demo"
+	}
+}
